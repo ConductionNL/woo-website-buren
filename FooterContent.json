@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Contact",
+    "items": [
+      {
+        "ariaLabel": "Phone number",
+        "value": "14 0344",
+        "link": "tel:140344",
+        "icon": { "prefix": "fas", "icon": "phone", "placement": "left" }
+      },
+      {
+        "ariaLabel": "Phone number international",
+        "value": "+31 344 579279",
+        "link": "tel:+31344579279",
+        "icon": { "prefix": "fas", "icon": "globe-europe", "placement": "left" }
+      },
+      {
+        "ariaLabel": "Address",
+        "multiRow": "De Wetering 1 \n4021 VZ Maurik",
+        "icon": { "prefix": "fas", "icon": "location-dot", "placement": "left" }
+      }
+    ]
+  },
+  {
+    "title": "Snel naar",
+    "items": [
+      {
+        "ariaLabel": "Phone number",
+        "value": "Aanmelden nieuwsbrief",
+        "link": "https://www.buren.nl/nieuwsbrief-buren/"
+      },
+      {
+        "ariaLabel": "Phone number international",
+        "value": "Webarchief",
+        "link": "https://www.buren.nl/webarchief/"
+      },
+      {
+        "ariaLabel": "Address",
+        "value": "Werken bij de gemeente",
+        "link": "https://www.buren.nl/vacatures/"
+      }
+    ]
+  },
+  {
+    "title": "Algemeen",
+    "items": [
+      {
+        "ariaLabel": "Privacyverklaring",
+        "value": "Privacyverklaring",
+        "link": "https://www.buren.nl/privacyverklaring/"
+      },
+      {
+        "ariaLabel": "Toegankelijkheidverklaring",
+        "value": "Toegankelijkheidverklaring",
+        "link": "https://www.buren.nl/toegankelijkheidsverklaring/"
+      }
+    ]
+  }
+]
